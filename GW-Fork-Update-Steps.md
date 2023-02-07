@@ -9,3 +9,5 @@ The following steps were used to update the forked repo with the latest version 
 5. Push the new branch up to GitHub - used GitHub desktop
 6. Create a pull request in GitHub with the base set to the new custom branch (v3.2.0-custom) merging the old custom branch (v3.1.5-custom)
 7. After opening the PR, if there are conflicts, view the conflicts in GitHub, and fix them in GitHub
+8. After fixing any conflicts, squash and merge the commits into one commit
+9. Test the GW install on a local environment before deleting old custom branch (v3.1.5-custom)
