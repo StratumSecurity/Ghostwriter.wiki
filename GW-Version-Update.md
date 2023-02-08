@@ -8,3 +8,5 @@ The following steps were used to update the GW version on a server.
    sudo ghostwriter-cli-linux containers build  
    sudo ghostwriter-cli-linux containers up
 5. Remove the old GW version directory after confirming new version is working
+
+Reference: https://www.ghostwriter.wiki/getting-started/updating-ghostwriter#installing-updates
