@@ -7,6 +7,7 @@ The following steps were used to update the GW version on a server.
 4. In the new GW version directory, run:   
    sudo ghostwriter-cli-linux containers build  
    sudo ghostwriter-cli-linux containers up
-5. Remove the old GW version directory after confirming new version is working
+5. Review the readme.md file under the GW ssl directory about TLS certs - default nginx configuration looks for certs in the /ssl dir in the GW dir
+6. Remove the old GW version directory after confirming new version is working
 
 Reference: https://www.ghostwriter.wiki/getting-started/updating-ghostwriter#installing-updates
