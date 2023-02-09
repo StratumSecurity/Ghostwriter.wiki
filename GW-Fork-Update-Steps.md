@@ -7,7 +7,8 @@ The following steps were used to update the forked repo with the latest version 
    git checkout tags/v3.2.0  
    git branch v3.2.0-custom
 5. Push the new branch up to GitHub - used GitHub desktop
-6. Create a pull request in GitHub with the base set to the new custom branch (v3.2.0-custom) merging the old custom branch (v3.1.5-custom)
-7. After opening the PR, if there are conflicts, view the conflicts in GitHub, and fix them in GitHub
-8. After fixing any conflicts, squash and merge the commits into one commit
-9. Test the GW install on a local environment before deleting old custom branch (v3.1.5-custom)
+6. Lock the current custom version branch in GitHub under Settings to prevent any more commits on the branch: https://github.com/StratumSecurity/Ghostwriter/settings/branches
+7. Create a pull request in GitHub with the base set to the new custom branch (v3.2.0-custom) merging the old locked custom branch (v3.1.5-custom)
+8. After opening the PR, if there are conflicts, view the conflicts in GitHub, and fix them in GitHub
+9. After fixing any conflicts, squash and merge the commits into one commit
+10. Test the GW install on a local environment before deleting old custom branch (v3.1.5-custom)
