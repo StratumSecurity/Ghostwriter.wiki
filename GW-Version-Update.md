@@ -11,7 +11,6 @@ git pull
 git checkout v3.2.1-custom
 ./ghostwriter-cli-linux containers down
 ./ghostwriter-cli-linux containers build
-./ghostwriter-cli-linux containers up
 ```
 
 For TLS certs:
