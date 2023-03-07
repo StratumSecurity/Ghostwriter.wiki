@@ -1,0 +1,1 @@
+In the event of a password is forgotten and a change is required, please contact an admin (either John, Jared, or Colin) to provide you a temporary password. The forgot password is not setup to send emails.
