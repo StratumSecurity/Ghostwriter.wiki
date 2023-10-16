@@ -5,9 +5,9 @@
    ln -s /usr/libexec/docker/cli-plugins/docker-compose /usr/bin/docker-compose
 4. git clone the custom GW repo under /opt/  
 5. Drop Stratum cert under /ssl/ dir once given  
-6. ./ghostwriter-cli config allowhost <IP ADDRESS or DOMAIN>  
-   ./ghostwriter-cli containers down  
-   ./ghostwriter-cli containers up  
+6. ./ghostwriter-cli-linux config allowhost <IP ADDRESS or DOMAIN>  
+   ./ghostwriter-cli-linux containers down  
+   ./ghostwriter-cli-linux containers up  
 7. Add data and make some changes in admin panel:  
    Add custom project types:  
    - Mobile Application Assessment
