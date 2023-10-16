@@ -28,3 +28,5 @@
 
    Global Settings
    - Set to New York time (EST)
+
+   Import findings boilerplate, templates, and add users
