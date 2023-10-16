@@ -21,7 +21,7 @@
    - Security Consultant
 
    Add custom finding types:  
-   - Code Review
+   - Code Review, Internal, External
 
    Global Configuration Changes:
    - Report Configuration - change border color around images to black (000000)
