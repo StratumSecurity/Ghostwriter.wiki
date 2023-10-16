@@ -23,8 +23,8 @@
    Add custom finding types:  
    - Code Review, Internal, External
 
-   Global Configuration Changes:
-   - Report Configuration - change border color around images to black (000000)
+   Global Report Configuration Changes:
+   - Set default report name to {client} - {assessment_type} - {title} - v1
 
    Global Settings
    - Set to New York time (EST)
