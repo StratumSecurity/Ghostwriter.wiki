@@ -5,7 +5,7 @@ Prerequisites for new installs run:
 git clone https://github.com/StratumSecurity/Ghostwriter.git
 ```
 
-Update Steps
+### Update Steps
 ```
 git pull
 git checkout v3.2.1-custom
@@ -13,7 +13,11 @@ git checkout v3.2.1-custom
 ./ghostwriter-cli-linux containers build
 ```
 
-For TLS certs:
+### Data Purge on each deploy
+1. Delete the Informational severity role
+2. Delete the Assessment Lead and Operator roles (We only need Security Consultant and Peer Reviewer)
+
+### For TLS certs
 Review the readme.md file under the GW ssl directory - default nginx configuration looks for certs in the /ssl dir in the GW dir
 
 Reference: https://www.ghostwriter.wiki/getting-started/updating-ghostwriter#installing-updates
