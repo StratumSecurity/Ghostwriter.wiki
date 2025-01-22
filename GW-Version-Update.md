@@ -16,7 +16,6 @@ git checkout v3.2.1-custom
 ### Data Purge on each deploy
 1. Delete the Informational severity role
 2. Delete the Assessment Lead and Operator roles (We only need Security Consultant and Peer Reviewer)
-3. Make sure the Figure Casing configuration is unchecked
 
 ### For TLS certs
 Review the readme.md file under the GW ssl directory - default nginx configuration looks for certs in the /ssl dir in the GW dir
